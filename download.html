@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Download App</title>
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="card-container">
+
+    <!-- การ์ดที่ 1 -->
+    <div class="card">
+        <h1><i class="fa-solid fa-download"></i> ดาวน์โหลดแอปของเรา</h1>
+        <p>กดปุ่มด้านล่างเพื่อดาวน์โหลดเวอร์ชันล่าสุด</p>
+
+        <div class="download-group">
+            <a href="files/app-windows.zip" download class="download-btn">
+                <i class="fa-brands fa-windows"></i> Windows
+            </a>
+            <a href="files/app-android.apk" download class="download-btn">
+                <i class="fa-brands fa-android"></i> Android
+            </a>
+            <a href="files/app-ios.zip" download class="download-btn">
+                <i class="fa-brands fa-apple"></i> iOS
+            </a>
+        </div>
+
+        <div class="version">
+            <p>เวอร์ชันล่าสุด: v1.0</p>
+            <p>ขนาดไฟล์: 25MB</p>
+        </div>
+    </div>
+
+    <!-- การ์ดที่ 2 -->
+    <div class="card">
+        <h1><i class="fa-solid fa-star"></i> ฟีเจอร์พิเศษ</h1>
+        <p>ความสามารถหลักของแอป</p>
+
+        <div class="version">
+            <p>✔ ระบบปลอดภัย</p>
+            <p>✔ ใช้งานง่าย</p>
+            <p>✔ อัปเดตฟรี</p>
+        </div>
+    </div>
+
+    <!-- การ์ดที่ 3 -->
+    <div class="card">
+        <h1><i class="fa-solid fa-circle-info"></i> ข้อมูลเพิ่มเติม</h1>
+        <p>รายละเอียดเพิ่มเติม</p>
+
+        <div class="version">
+            <p>รองรับ Windows / Android / iOS</p>
+            <p>Support 24 ชั่วโมง</p>
+        </div>
+    </div>
+
+</div>
+
+<!-- Canvas หิมะ -->
+<canvas id="snow"></canvas>
+
+<script src="snow.js"></script>
+
+</body>
+</html>
